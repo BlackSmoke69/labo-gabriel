@@ -1,0 +1,246 @@
+# Généré par outils/extraire_voix.js — ne pas modifier à la main
+vq4iqot | Mission 1 : Allume la lumière. Prends la pile et relie-la à l'ampoule avec deux fil. | 0.55
+v1qsfwfb | Prends la pile et relie-la à l'ampoule avec deux fil. | 0.5
+v8kngn6 | Glisse la pile sur la table. Ensuite, tire un fil depuis le plusse rouge de la pile jusqu'à l'ampoule. Puis un autre fil depuis le moins bleu. | 0.45
+vvpsq2z | Mission réussie ! Le courant sort de la pile, traverse l'ampoule et revient dans la pile. C'est une boucle ! | 0.75
+v1nuj54t | Mission réussie ! Le courant sort de la pile, traverse l'ampoule et revient dans la pile. C'est une boucle ! Tu gagnes le badge Pro de la lumière ! | 0.75
+vw0vpms | Mission 2 : La boucle. Touche un fil pour le couper. Que se passe-t-il ? | 0.55
+v1sloyfl | Touche un fil pour le couper. Que se passe-t-il ? | 0.5
+v1n54vzf | Touche un des deux fil avec ton doigt. | 0.45
+v7s3aks | La boucle est ouverte : plus de lumière ! remets le fil. | 0.5
+vasa8z5 | Tire un fil depuis la borne libre de la pile jusqu'à la borne libre de l'ampoule. | 0.45
+v1nl7rfe | Mission réussie ! Sans boucle fermée, le courant ne passe pas. Avec la boucle, la lumière revient ! | 0.75
+v1vxgwjz | Mission réussie ! Sans boucle fermée, le courant ne passe pas. Avec la boucle, la lumière revient ! L'atelier libre est ouvert ! | 0.75
+v13v1l8 | Mission réussie ! Sans boucle fermée, le courant ne passe pas. Avec la boucle, la lumière revient ! Tu gagnes le badge Pro de la lumière ! | 0.75
+v1xlxjkp | Mission réussie ! Sans boucle fermée, le courant ne passe pas. Avec la boucle, la lumière revient ! Tu gagnes le badge Pro de la lumière ! L'atelier libre est ouvert ! | 0.75
+v8fpb1g | Mission 3 : L'interrupteur. Fais une boucle avec la pile, l'interrupteur et l'ampoule. | 0.55
+v1cxkaip | Fais une boucle avec la pile, l'interrupteur et l'ampoule. | 0.5
+v1kfp9ca | Le courant doit passer par l'interrupteur : pile, puis interrupteur, puis ampoule, puis retour à la pile. | 0.45
+v1hytinp | La lumière marche ! Mais l'interrupteur doit être dans la boucle. | 0.5
+v1evj0er | Touche l'interrupteur pour allumer. | 0.5
+v16e3ofg | Touche le levier de l'interrupteur. | 0.45
+v1rykkvv | Maintenant, éteins avec l'interrupteur. | 0.5
+v12sqrv7 | Touche encore le levier. | 0.45
+v65u8dt | Mission réussie ! L'interrupteur ouvre et ferme la boucle. Comme dans ta chambre ! | 0.75
+v15dr5ey | Mission réussie ! L'interrupteur ouvre et ferme la boucle. Comme dans ta chambre ! Tu gagnes le badge Pro des commandes ! | 0.75
+v9lzgar | Mission 4 : La sonnette. Fabrique une sonnette qui marche avec le bouton. | 0.55
+v1gsxk4e | Fabrique une sonnette qui marche avec le bouton. | 0.5
+vp1452x | Mets le bouton dans la boucle : pile, bouton, sonnette, puis retour à la pile. | 0.45
+vzkntnu | Ça sonne tout le temps ! Utilise le bouton rose dans la boucle. | 0.5
+v1ny1vgf | appuie sur le bouton pour sonner ! | 0.5
+v1bu9sgx | Garde ton doigt sur le bouton rose. | 0.45
+vd19r8f | Mission réussie ! Le bouton ferme la boucle seulement quand on appuie. Dring ! | 0.75
+v1y6dxvo | Mission réussie ! Le bouton ferme la boucle seulement quand on appuie. Dring ! Tu gagnes le badge Pro des commandes ! | 0.75
+v7wk2u6 | Mission 5 : Le ventilateur. Fais tourner le ventilateur. | 0.55
+v127le0x | Fais tourner le ventilateur. | 0.5
+v13n31h6 | Il lui faut une pile et deux fil, comme l'ampoule. | 0.45
+v1dq3uq9 | Ajoute l'interrupteur dans la boucle pour pouvoir l'arrêter. | 0.5
+v1ap3zjp | Coupe un fil, puis passe par l'interrupteur. | 0.45
+vp2twd8 | arrête le ventilateur avec l'interrupteur. | 0.5
+v1etyk6k | Mission réussie ! L'électricité peut faire bouger les choses. Quel bon vent ! | 0.75
+v1pw7in5 | Mission réussie ! L'électricité peut faire bouger les choses. Quel bon vent ! Tu gagnes le badge Pro des moteurs ! | 0.75
+v1uzium5 | Mission 6 : Le moteur. Fais tourner le moteur. | 0.55
+v1tjtgcu | Fais tourner le moteur. | 0.5
+vrnbjwo | Une pile et deux fil. | 0.45
+v1ntbxs3 | Regarde la flèche. Fais tourner le moteur dans l'autre sens ! | 0.5
+vdkjv3v | Échange les fil : coupe-les, puis branche le plusse de la pile sur l'autre borne du moteur. | 0.45
+vbfs43z | Mission réussie ! Quand on inverse le plusse et le moins, le moteur tourne à l'envers. Pratique pour reculer ! | 0.75
+v1j11xk2 | Mission réussie ! Quand on inverse le plusse et le moins, le moteur tourne à l'envers. Pratique pour reculer ! Tu gagnes le badge Pro des moteurs ! | 0.75
+v1xw5327 | Mission 7 : À la suite. Allume les deux ampoules À la suite : le courant passe dans l'une, puis dans l'autre. | 0.55
+vu7wczn | Allume les deux ampoules À la suite : le courant passe dans l'une, puis dans l'autre. | 0.5
+v133yab | Plusse de la pile vers la première ampoule. Première ampoule vers la deuxième. Deuxième ampoule vers le moins de la pile. | 0.45
+v1qniv8m | Elles brillent fort : elles sont côte à côte. Essaie l'une après l'autre ! | 0.5
+v68dnii | Mission réussie ! À la suite, les ampoules se partagent le courant : elles brillent moins fort. | 0.75
+voecw3k | Mission réussie ! À la suite, les ampoules se partagent le courant : elles brillent moins fort. Tu gagnes le badge Pro des circuits ! | 0.75
+v1pa597t | Mission 8 : Côte à côte. Maintenant, donne à chaque ampoule son propre chemin vers la pile. Elles doivent briller fort ! | 0.55
+van8ert | Maintenant, donne à chaque ampoule son propre chemin vers la pile. Elles doivent briller fort ! | 0.5
+vu32inz | Chaque ampoule a un fil vers le plusse de la pile, et un fil vers le moins de la pile. | 0.45
+vyznvu0 | Elles brillent un peu faiblement : elles sont à la suite. Relie chacune directement à la pile ! | 0.5
+v1dvejvy | Mission réussie ! Côte à côte, chaque ampoule a son chemin : elles brillent fort toutes les deux ! | 0.75
+vtfa3ms | Mission réussie ! Côte à côte, chaque ampoule a son chemin : elles brillent fort toutes les deux ! Tu gagnes le badge Pro des circuits ! | 0.75
+v5xjqsg | Mission 9 : Lumière et vent. Un seul interrupteur doit commander l'ampoule et le ventilateur. | 0.55
+vwmwopn | Un seul interrupteur doit commander l'ampoule et le ventilateur. | 0.5
+v1vbqqlp | Le courant de la pile passe d'abord par l'interrupteur, puis va vers l'ampoule et vers le ventilateur. | 0.45
+v152cysi | allume tout ! | 0.5
+vj8myjp | Touche l'interrupteur. | 0.45
+v14npxki | éteins tout ! | 0.5
+v18e8tth | Touche encore l'interrupteur. | 0.45
+v1iub6af | Mission réussie ! Un seul interrupteur pour toute la machine. Tu es un vrai ingénieur ! | 0.75
+vht2knx | Mission réussie ! Un seul interrupteur pour toute la machine. Tu es un vrai ingénieur ! Tu gagnes le badge Pro des circuits ! | 0.75
+v11g3wyz | Mission 10 : La grande machine. Une seule pile : l'interrupteur commande le ventilateur, et le bouton commande la sonnette. | 0.55
+v1aj8okh | Une seule pile : l'interrupteur commande le ventilateur, et le bouton commande la sonnette. | 0.5
+vzheow6 | Fais deux chemins depuis la pile : un avec l'interrupteur et le ventilateur, un autre avec le bouton et la sonnette. | 0.45
+v1hkvbph | allume le ventilateur. | 0.5
+v18ysf8g | Et maintenant, fais sonner ! | 0.5
+veizwq0 | Appuie sur le bouton rose. | 0.45
+vh5csq8 | Mission réussie ! Deux machines avec une seule pile. Bravo, Gabriel le Professionnel ! | 0.75
+v1h0ttbu | Mission réussie ! Deux machines avec une seule pile. Bravo, Gabriel le Professionnel ! Tu gagnes le badge Pro des circuits ! | 0.75
+v9oev4k | Mission 11 : La lède. Allume la lède rouge. Attention : elle a un côté plusse et un côté moins ! | 0.55
+v1qomj38 | Allume la lède rouge. Attention : elle a un côté plusse et un côté moins ! | 0.5
+vfz00t1 | Relie le plusse rouge de la pile au plusse de la lède, et le moins bleu de la pile au moins de la lède. | 0.45
+v1bixpul | La lède reste éteinte : elle est branchée à l'envers ! Le plusse de la pile va sur le plusse de la lède. | 0.5
+v1akph2w | Bravo ! Maintenant, branche-la à l'envers pour voir. | 0.5
+v1ukgz74 | Coupe les deux fil. Ensuite relie le plusse de la pile au moins de la lède, et le moins de la pile au plusse de la lède. | 0.45
+v1qive5y | Mission réussie ! La LED est une lumière à sens unique : le courant n'entre que par son côté plusse. Et elle consomme très peu ! | 0.75
+vn00jah | Mission réussie ! La LED est une lumière à sens unique : le courant n'entre que par son côté plusse. Et elle consomme très peu ! Tu gagnes le badge Pro des inventions ! | 0.75
+v4bm41x | Mission 12 : Le panneau solaire. Relie le panneau solaire au ventilateur avec deux fil. | 0.55
+vknxue0 | Relie le panneau solaire au ventilateur avec deux fil. | 0.5
+v180e5qf | Un fil du plusse du panneau au plusse du ventilateur, un fil du moins du panneau au moins du ventilateur. | 0.45
+voyth8d | Rien ne tourne : il fait nuit ! Pose le soleil près du panneau. | 0.5
+v1l7het2 | Prends le soleil en bas et pose-le juste au-dessus du panneau solaire. | 0.45
+v1sg2bjf | Le soleil est trop loin. Approche-le du panneau ! | 0.5
+v1bmuu0j | Maintenant, éloigne le soleil. Que se passe-t-il ? | 0.5
+vlojpm8 | Fais glisser le soleil loin du panneau, ou range-le dans la barre du bas. | 0.45
+v1q6iy44 | Mission réussie ! Le panneau solaire transforme la lumière du soleil en électricité. Sans soleil, pas de courant ! | 0.75
+vfk65ij | Mission réussie ! Le panneau solaire transforme la lumière du soleil en électricité. Sans soleil, pas de courant ! Tu gagnes le badge Pro des inventions ! | 0.75
+v1xwb5mc | Mission 13 : Le feu tricolore. Fabrique un feu tricolore : chaque lède a son propre interrupteur. | 0.55
+v1vztciu | Fabrique un feu tricolore : chaque lède a son propre interrupteur. | 0.5
+v1hkyvdd | Pour chaque lède : le plusse de la pile va à un interrupteur, l'interrupteur va au plusse de la lède, et le moins de la lède revient au moins de la pile. | 0.45
+vva5l72 | Feu vert : les voitures passent ! Allume seulement la lède verte. | 0.5
+va9r0sr | Ferme l'interrupteur de la lède verte. Les autres doivent être ouverts. | 0.45
+vlq7buk | Feu orange : attention ! Allume seulement la lède orange. | 0.5
+vm3379t | Éteins la verte, allume l'orange. | 0.45
+v1gr7om2 | Feu rouge : tout le monde s'arrête ! Allume seulement la lède rouge. | 0.5
+vitnqzv | Éteins l'orange, allume la rouge. | 0.45
+v1vncudk | Mission réussie ! Tu as construit un vrai feu tricolore, comme au carrefour ! Vert, orange, rouge. | 0.75
+v1lnbfvb | Mission réussie ! Tu as construit un vrai feu tricolore, comme au carrefour ! Vert, orange, rouge. Tu gagnes le badge Pro des inventions ! | 0.75
+v15107mi | Mission 14 : La veilleuse. Fais une boucle avec la pile, le capteur nuit et l'ampoule. Pose le capteur près du soleil. | 0.55
+vvj6mc6 | Fais une boucle avec la pile, le capteur nuit et l'ampoule. Pose le capteur près du soleil. | 0.5
+v1i9ffud | Pose le capteur à côté du soleil. Ensuite : pile, capteur, ampoule, et retour à la pile. | 0.45
+vtwoz0f | La lampe brille en plein jour ! Le capteur de nuit doit être dans la boucle, près du soleil. | 0.5
+v1u2wc68 | Il fait jour : la lampe dort. Fais la nuit : range le soleil dans la barre du bas ! | 0.5
+vpfy6o6 | Fais glisser le soleil tout en bas de l'écran. | 0.45
+v3iwrq7 | La lampe s'allume toute seule ! Fais revenir le jour : remets le soleil près du capteur. | 0.5
+vuem8ar | Reprends le soleil en bas et pose-le à côté du capteur. | 0.45
+vwa86z3 | Le soleil est trop loin du capteur. Approche-le ! | 0.5
+v1ye6dv4 | Mission réussie ! Le capteur de nuit allume la lampe tout seul quand il fait noir. Comme les lampadaires de la rue ! | 0.75
+v1llk1v1 | Mission réussie ! Le capteur de nuit allume la lampe tout seul quand il fait noir. Comme les lampadaires de la rue ! Tu gagnes le badge Pro des robots ! | 0.75
+valxhos | Mission 15 : L'alarme. Fabrique une alarme : mets le capteur aimant dans la boucle de la sonnette. | 0.55
+vg7hpxp | Fabrique une alarme : mets le capteur aimant dans la boucle de la sonnette. | 0.5
+v1b08bue | Pile, capteur aimant, sonnette, puis retour à la pile. Garde le capteur loin de l'aimant pour l'instant. | 0.45
+v15hux4m | Ça sonne tout le temps ! Utilise le capteur aimant dans la boucle. | 0.5
+vuiokv2 | Un voleur ouvre la porte ! approche l'aimant du capteur. | 0.5
+v18w50ju | Fais glisser l'aimant juste à côté du capteur aimant. | 0.45
+v7erecc | éloigne l'aimant pour arrêter l'alarme. | 0.5
+v1n9y7fr | Fais glisser l'aimant loin du capteur. | 0.45
+v1ljplai | Mission réussie ! Quand l'aimant s'approche, les lames du capteur se touchent et ferment la boucle. Les alarmes des portes marchent comme ça ! | 0.75
+vhqcehj | Mission réussie ! Quand l'aimant s'approche, les lames du capteur se touchent et ferment la boucle. Les alarmes des portes marchent comme ça ! Tu gagnes le badge Pro des robots ! | 0.75
+v57xssa | Mission 16 : La voiture robot. Fais rouler la voiture robot. | 0.55
+v1qh378q | Fais rouler la voiture robot. | 0.5
+v13df98w | Une pile et deux fil, comme le moteur. | 0.45
+vcte21f | Fais-la reculer : elle doit rouler dans l'autre sens ! | 0.5
+vz1oc9m | Échange les fil : le plusse de la pile va sur l'autre borne de la voiture. | 0.45
+v1uuuifr | Mets le capteur aimant dans la boucle : la voiture ne roulera que si l'aimant est tout près. | 0.5
+v1tzz5ks | Coupe un fil, puis fais passer le courant par le capteur aimant. Garde l'aimant loin pour l'instant. | 0.45
+vo8nwym | Approche l'aimant du capteur : en route ! | 0.5
+v18i93l7 | Pose l'aimant juste à côté du capteur aimant. | 0.45
+v1t46b0v | Mission réussie ! Ta voiture robot démarre toute seule avec l'aimant. Tu es un vrai inventeur de robots, Gabriel le Professionnel ! | 0.75
+v1u4w91u | Mission réussie ! Ta voiture robot démarre toute seule avec l'aimant. Tu es un vrai inventeur de robots, Gabriel le Professionnel ! Tu gagnes le badge Pro des robots ! | 0.75
+v10y8njl | Mission 17 : La résistance. Mets la résistance dans la boucle, entre la pile et l'ampoule. | 0.55
+vjq8ct | Mets la résistance dans la boucle, entre la pile et l'ampoule. | 0.5
+v1378sud | Pose la résistance, puis relie : pile, résistance, ampoule, et retour à la pile. | 0.45
+v2bvhu2 | L'ampoule brille fort : la résistance n'est pas dans la boucle. Fais passer le courant par elle ! | 0.5
+vs2d7w | Enlève la résistance (glisse-la dans la barre du bas) et relie directement la pile à l'ampoule. Elle brille plus fort ! | 0.5
+v15hc6ux | Fais glisser la résistance en bas. Ensuite, un fil du plusse de la pile vers l'ampoule, et un fil de l'ampoule vers le moins. | 0.45
+v160c3je | Mission réussie ! La résistance freine le courant : il passe moins fort, et l'ampoule brille moins. On s'en sert pour protéger les petites lampes et les LED ! | 0.75
+vw2nudm | Mission réussie ! La résistance freine le courant : il passe moins fort, et l'ampoule brille moins. On s'en sert pour protéger les petites lampes et les LED ! Tu gagnes le badge Pro des mesures ! | 0.75
+v19m1mtq | Mission 18 : Le compteur. Mets le compteur dans la boucle : il va afficher le courant qui passe. | 0.55
+v6f2olt | Mets le compteur dans la boucle : il va afficher le courant qui passe. | 0.5
+v1ryxheo | Pile, compteur, ampoule, puis retour à la pile. Le compteur se branche comme un fil. | 0.45
+vdlg3cf | Ajoute une deuxième ampoule à la suite dans la boucle. Le chiffre du compteur baisse ! | 0.5
+vfxi04s | Prends une ampoule dans la barre du bas. Place-la dans la boucle, après la première : le courant passe dans l'une, puis dans l'autre. | 0.45
+v1l6ln4p | Mission réussie ! Le compteur mesure le courant en ampères. Plus il y a de lampes à la suite, moins il passe de courant ! | 0.75
+v1xkmmft | Mission réussie ! Le compteur mesure le courant en ampères. Plus il y a de lampes à la suite, moins il passe de courant ! Tu gagnes le badge Pro des mesures ! | 0.75
+v1jfxi49 | Mission 19 : Le bon réglage. Cette petite lampe ne doit pas recevoir plus de 0,4 A. Mets le compteur et la résistance dans la boucle pour surveiller et freiner. | 0.55
+v1phwfw0 | Cette petite lampe ne doit pas recevoir plus de 0,4 A. Mets le compteur et la résistance dans la boucle pour surveiller et freiner. | 0.5
+v1pgjf49 | Pile, compteur, résistance, ampoule, puis retour à la pile : tout se suit sur le même fil. | 0.45
+vb572i9 | Fais en sorte que le compteur affiche moins de 0,4 A, et que la lampe reste allumée. | 0.5
+v15f591e | La résistance freine le courant. Si le chiffre est trop haut, ajoute-la dans la boucle ou choisis un autre fil. | 0.45
+vv5dej9 | Le compteur affiche trop : la résistance doit être dans la boucle pour freiner le courant ! | 0.5
+vaahk9v | Mission réussie ! Avec le compteur, tu vois le courant. Avec la résistance, tu le règles. Un vrai électricien fait ça tous les jours ! | 0.75
+v15t66cj | Mission réussie ! Avec le compteur, tu vois le courant. Avec la résistance, tu le règles. Un vrai électricien fait ça tous les jours ! Tu gagnes le badge Pro des mesures ! | 0.75
+v10hgtxe | Mission 20 : Le fusible. Mets le fusible dans la boucle : il laisse passer le courant, et il te protège. | 0.55
+v1av7fyr | Mets le fusible dans la boucle : il laisse passer le courant, et il te protège. | 0.5
+v16ajy8j | Pile, fusible, ampoule, puis retour à la pile. | 0.45
+vo3e9s1 | Ajoute une deuxième ampoule à côté de la première. Trop de courant ! Que se passe-t-il ? | 0.5
+vukrn5t | Relie la deuxième ampoule à la pile, à côté de la première : chacune a son fil du plusse et son fil du moins. | 0.45
+vjvjcms | Remplace le fusible grillé par un neuf, et enlève une ampoule pour que le courant reste faible. | 0.5
+vvp4ul9 | Glisse le fusible grillé dans la barre du bas, prends-en un neuf. Enlève une ampoule en la glissant aussi vers le bas. | 0.45
+vvvutuy | Mission réussie ! Le fusible a fondu pour protéger les fil. Mieux vaut un fusible grillé qu'un fil qui chauffe. Il ne sert qu'une fois, on le remplace ! | 0.75
+v1j7s1ro | Mission réussie ! Le fusible a fondu pour protéger les fil. Mieux vaut un fusible grillé qu'un fil qui chauffe. Il ne sert qu'une fois, on le remplace ! Tu gagnes le badge Pro de la sécurité ! | 0.75
+v14sgmt5 | Mission 21 : Le bon calibre. Fais briller les 3 ampoules en même temps, côte à côte, avec la pile. | 0.55
+v1y3gkze | Fais briller les 3 ampoules en même temps, côte à côte, avec la pile. | 0.5
+vf5bzdw | Chaque ampoule a son fil du plusse et son fil du moins, comme dans la mission 4-2. | 0.45
+vxjiowy | Elles brillent moins fort : elles sont à la suite. Mets-les côte à côte ! | 0.5
+v1vvmuzi | Ajoute un fusible dans la boucle. Le petit fond : choisis le gros fusible ! | 0.5
+v1t68nmn | Le petit fusible fond au-dessus de 1,2 A. Le gros tient jusqu'à 3 A. | 0.45
+v4u8p7u | Le petit fusible a fondu : trois lampes demandent plus de courant. Prends le gros fusible ! | 0.5
+vvuoxuv | Mission réussie ! Le gros fusible tient 3 A : il laisse passer le courant des trois lampes. Le bon fusible, c'est celui qui est adapté au courant ! | 0.75
+v1jz20hl | Mission réussie ! Le gros fusible tient 3 A : il laisse passer le courant des trois lampes. Le bon fusible, c'est celui qui est adapté au courant ! Tu gagnes le badge Pro de la sécurité ! | 0.75
+v1us1i8m | Mission 22 : Le gardien. Mets le fusible et l'interrupteur dans la boucle : le fusible protège, l'interrupteur commande. | 0.55
+v1nlxa8l | Mets le fusible et l'interrupteur dans la boucle : le fusible protège, l'interrupteur commande. | 0.5
+vn9pbdm | Pile, fusible, interrupteur, ampoule, puis retour à la pile. | 0.45
+v1bf21h9 | Allume l'ampoule avec l'interrupteur. Le fusible doit rester intact. | 0.5
+v1uw1jnx | Mission réussie ! Le fusible est un gardien : il ne fait rien quand tout va bien, mais il coupe le courant en cas de danger. Les maisons ont des fusibles ou des disjoncteurs qui font ce travail ! | 0.75
+v2gxyoj | Mission réussie ! Le fusible est un gardien : il ne fait rien quand tout va bien, mais il coupe le courant en cas de danger. Les maisons ont des fusibles ou des disjoncteurs qui font ce travail ! Tu gagnes le badge Pro de la sécurité ! | 0.75
+v1i2lwkl | Mission 23 : Le fil coupé. La lampe ne s'allume plus. Répare-la ! | 0.55
+vcqbpme | La lampe ne s'allume plus. Répare-la ! | 0.5
+vwl30zh | Il manque le fil du moins : relie le moins bleu de la pile à l'autre borne de l'ampoule. | 0.45
+v12ktuhl | Regarde les deux bornes de l'ampoule : il manque un fil. | 0.5
+v1sysunp | Mission réussie ! Un circuit doit former une boucle complète. Il suffit d'un seul fil coupé pour que tout s'arrête ! | 0.75
+v1pn2rt5 | Mission réussie ! Un circuit doit former une boucle complète. Il suffit d'un seul fil coupé pour que tout s'arrête ! Tu gagnes le badge Pro des réparations ! | 0.75
+v1mmtqes | Mission 24 : La lède à l'envers. La lède rouge ne s'allume pas. Trouve pourquoi et répare-la ! | 0.55
+vz39aq8 | La lède rouge ne s'allume pas. Trouve pourquoi et répare-la ! | 0.5
+v7ezt8h | Refais les deux fil : le plusse rouge de la pile va sur le plusse de la lède. | 0.45
+vmfxwn | Regarde les deux pattes de la lède : elles sont branchées à l'envers. | 0.5
+v1wers1q | Mission réussie ! Une LED ne laisse passer le courant que dans un sens. Le plusse doit aller sur le plusse ! | 0.75
+v8283z6 | Mission réussie ! Une LED ne laisse passer le courant que dans un sens. Le plusse doit aller sur le plusse ! Tu gagnes le badge Pro des réparations ! | 0.75
+v1jh9hvy | Mission 25 : Le fusible grillé. La lampe est éteinte. Un objet est cassé dans le circuit. Répare-le ! | 0.55
+vxcn9pr | La lampe est éteinte. Un objet est cassé dans le circuit. Répare-le ! | 0.5
+v8kst7h | Glisse le fusible grillé dans la barre du bas. Prends un fusible neuf et branche-le à sa place, avec deux fil. | 0.45
+v1eij3o2 | Regarde le petit objet au milieu : il est noir et cassé. | 0.5
+v5hrnf5 | Mission réussie ! Le fusible grillé a coupé le courant pour protéger le circuit. Tu l'as remplacé, et la lumière revient ! | 0.75
+v82ifxp | Mission réussie ! Le fusible grillé a coupé le courant pour protéger le circuit. Tu l'as remplacé, et la lumière revient ! Tu gagnes le badge Pro des réparations ! | 0.75
+vmir2ws | Mission 26 : L'interrupteur oublié. La lampe brille tout le temps. Elle doit s'éteindre avec l'interrupteur. Répare le circuit ! | 0.55
+v1f0lq2 | La lampe brille tout le temps. Elle doit s'éteindre avec l'interrupteur. Répare le circuit ! | 0.5
+v91vtta | Coupe le fil entre la pile et l'ampoule (touche-le). Puis relie : pile, interrupteur, ampoule. | 0.45
+v1y1ryk | L'interrupteur est posé, mais aucun fil ne le touche. Le courant ne passe pas par lui. | 0.5
+v1rzi03t | Bien ! Maintenant, touche l'interrupteur pour allumer la lampe. | 0.5
+vv2ndde | Et maintenant, éteins la lampe avec l'interrupteur. | 0.5
+ventdn5 | Mission réussie ! L'interrupteur ouvre et ferme la boucle. Sans lui, la lampe ne peut plus s'éteindre ! | 0.75
+v35p25p | Mission réussie ! L'interrupteur ouvre et ferme la boucle. Sans lui, la lampe ne peut plus s'éteindre ! Tu gagnes le badge Pro des réparations ! | 0.75
+vsd9aks | Mission 27 : Deux pannes. Deux pannes ! Le circuit est cassé à deux endroits. Trouve-les et répare-les toutes les deux ! | 0.55
+v1gunh6i | Deux pannes ! Le circuit est cassé à deux endroits. Trouve-les et répare-les toutes les deux ! | 0.5
+vh94rlu | Remplace le fusible grillé par un neuf, puis relie le moins de la pile à l'autre borne de la lampe. | 0.45
+vtz8d7f | Il y a un objet grillé au milieu, et un fil qui manque quelque part. | 0.5
+v3ci5ji | Mission réussie ! Deux pannes, deux réparations ! Un bon électricien vérifie tout le circuit, pas seulement un seul endroit. | 0.75
+vkduy4y | Mission réussie ! Deux pannes, deux réparations ! Un bon électricien vérifie tout le circuit, pas seulement un seul endroit. Tu gagnes le badge Pro des réparations ! | 0.75
+v1wjjmt4 | la pile | 0.45
+va7paqp | l'ampoule | 0.45
+vo9r387 | le ventilateur | 0.45
+vkjm5yw | le moteur | 0.45
+v1mxh10 | la sonnette | 0.45
+v71gfmz | l'interrupteur | 0.45
+vwalodd | le bouton | 0.45
+v10uxz53 | la lède rouge | 0.45
+v1qw8r31 | la lède orange | 0.45
+v10sf5st | la lède verte | 0.45
+v1b3yrnn | le panneau solaire | 0.45
+v15xb1bw | le soleil | 0.45
+voa5v7s | le capteur de nuit. Il ferme la boucle quand il fait noir | 0.45
+va3shdz | le capteur à aimant. Il ferme la boucle quand l'aimant s'approche | 0.45
+vwo089c | l'aimant | 0.45
+v1oo0t7u | la voiture robot | 0.45
+v1vw1u9v | la résistance. Elle freine le courant | 0.45
+v2hd51i | le compteur. Il affiche le courant qui passe | 0.45
+v15jn0tt | le fusible. Il fond si le courant est trop fort | 0.45
+vmxcej1 | le gros fusible. Il supporte plus de courant | 0.45
+v1xby60v | Termine d'abord la mission d'avant ! | 0.55
+v1brrjwn | Atelier libre ! Invente tes machines. | 0.55
+v10y1kxn | Bonjour Gabriel le Professionnel ! | 0.55
+vf3zxpx | Comme ça ? | 0.55
+vin5hxu | Bonjour Gabriel le Professionnel ! Prêt pour une mission ? | 0.55
+vyp3man | Termine la mission 2 pour ouvrir l'atelier libre ! | 0.55
+vb9mvnl | Invente tes machines ! Prends les objets en bas, et relie-les avec des fil. | 0.55
+v1861vus | Pof ! Le fusible a fondu : il y a trop de courant. Il coupe le circuit pour protéger les fil. Remplace-le par un neuf. | 0.55
+v1omsed2 | Attention, ça chauffe ! Le fil va directement du plusse au moins de la pile. On ne fait jamais ça en vrai, et on ne touche jamais les prises de la maison ! | 0.55

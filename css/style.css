@@ -1,0 +1,114 @@
+/* Le Labo de Gabriel — style futuriste néon, compatible Safari 12 (pas de "gap" en flex) */
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+html { touch-action: manipulation; }
+html, body { height: 100%; width: 100%; overflow: hidden; position: fixed; color: #DDEBFF;
+  font-family: "Avenir Next", "Futura", "Segoe UI", -apple-system, sans-serif; }
+body { background: #070B18; background-image: radial-gradient(ellipse at 50% -10%, #17295C 0%, #070B18 65%); }
+button { font-family: inherit; color: inherit; border: 0; background: none; cursor: pointer; outline: none; }
+.cache { display: none !important; }
+
+.ecran { position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: none; flex-direction: column; }
+.ecran.actif { display: flex; }
+
+/* ---------- accueil ---------- */
+#ecran-accueil { overflow-y: auto; -webkit-overflow-scrolling: touch; display: none; }
+#ecran-accueil.actif { display: block; }
+.accueil { max-width: 1000px; margin: 0 auto; padding: 14px 16px 30px; }
+.entete { display: flex; align-items: center; justify-content: center; }
+#robot-accueil { width: 130px; height: 130px; margin-right: 14px; }
+.t1 { font-size: 18px; letter-spacing: 7px; color: #22E4FF; }
+.t2 { font-size: 54px; font-weight: 800; letter-spacing: 5px; color: #fff; line-height: 1; text-shadow: 0 0 14px #22E4FF, 0 0 3px #9FF4FF; }
+.t3 { font-size: 15px; letter-spacing: 6px; color: #FF3DCB; margin-top: 2px; }
+.score { margin-left: 28px; font-size: 24px; font-weight: 700; padding: 8px 18px; border: 2px solid #FFE45C; border-radius: 30px; color: #FFE45C; box-shadow: 0 0 12px rgba(255,228,92,0.35); white-space: nowrap; }
+.section-titre { text-align: center; margin: 14px 0 4px; font-size: 13px; letter-spacing: 5px; color: #22E4FF; opacity: 0.85; }
+.chapitres { display: flex; flex-wrap: wrap; justify-content: center; }
+.chapitre { width: 228px; margin: 6px; padding: 10px 8px 8px; border-radius: 18px; background: rgba(14,27,61,0.9); border: 2px solid rgba(34,228,255,0.45); text-align: center; }
+.chapitre.bientot { opacity: 0.45; border-style: dashed; }
+.ch-emo { font-size: 34px; line-height: 1.1; }
+.ch-nom { font-size: 14px; font-weight: 700; letter-spacing: 2px; margin: 4px 0 6px; color: #BFF6FF; }
+.ch-idee { font-size: 12px; color: #9FB4DD; line-height: 1.4; letter-spacing: 1px; }
+.ch-niveaux { display: flex; justify-content: center; flex-wrap: wrap; }
+.niv { width: 50px; height: 50px; margin: 4px; border-radius: 25px; font-size: 20px; font-weight: 800; border: 3px solid #2C4A80; color: #6F86B5; background: #0B1530; }
+.niv.verrou { font-size: 16px; }
+.niv.ouvert { border-color: #FF3DCB; color: #fff; box-shadow: 0 0 12px rgba(255,61,203,0.65); -webkit-animation: pulse 1.6s ease-in-out infinite; animation: pulse 1.6s ease-in-out infinite; }
+.niv.fait { border-color: #22E4FF; color: #070B18; background: #22E4FF; box-shadow: 0 0 10px rgba(34,228,255,0.6); }
+@-webkit-keyframes pulse { 0%, 100% { -webkit-transform: scale(1); } 50% { -webkit-transform: scale(1.1); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+.btn-libre { display: block; margin: 14px auto 0; padding: 16px 36px; font-size: 22px; font-weight: 800; letter-spacing: 3px; border-radius: 40px; color: #070B18;
+  background: linear-gradient(90deg, #22E4FF, #3DFF9A); box-shadow: 0 0 18px rgba(34,228,255,0.5); }
+.btn-libre.verrou { background: #1A2A4F; color: #5D74A3; box-shadow: none; }
+.badges { display: flex; flex-wrap: wrap; justify-content: center; }
+.badge { width: 112px; margin: 6px 4px; text-align: center; font-size: 12px; font-weight: 700; line-height: 1.3; }
+.badge .hex { width: 58px; height: 58px; margin: 8px auto 10px; border-radius: 14px; -webkit-transform: rotate(45deg); transform: rotate(45deg);
+  display: flex; align-items: center; justify-content: center; background: #132650; border: 2px solid #FFE45C; box-shadow: 0 0 14px rgba(255,228,92,0.45); }
+.badge .hex span { -webkit-transform: rotate(-45deg); transform: rotate(-45deg); font-size: 28px; }
+.badge.verrou { opacity: 0.35; }
+.badge.verrou .hex { border-color: #3A4F7A; box-shadow: none; }
+.badge.grand { width: auto; }
+.badge.grand .hex { width: 76px; height: 76px; margin: 14px auto; }
+.badge.grand .hex span { font-size: 38px; }
+.btn-parents { display: block; margin: 22px auto 0; font-size: 12px; color: #5D74A3; padding: 10px 16px; border-radius: 14px; border: 1px dashed #2C4A80; }
+.btn-parents.presse { background: #132650; color: #9FB4DD; }
+
+/* ---------- jeu ---------- */
+.barre { flex: 0 0 auto; height: 74px; display: flex; align-items: center; padding: 0 10px; padding-left: max(10px, env(safe-area-inset-left));
+  background: rgba(10,20,46,0.96); border-bottom: 2px solid rgba(34,228,255,0.5); }
+.barre > * { margin-right: 8px; }
+.rond { flex: 0 0 auto; width: 54px; height: 54px; border-radius: 27px; border: 2px solid #22E4FF; font-size: 24px; color: #22E4FF; background: #0B1530;
+  display: flex; align-items: center; justify-content: center; }
+.rond:active { -webkit-transform: scale(0.93); transform: scale(0.93); }
+#btn-menu { font-size: 30px; }
+#robot-jeu { flex: 0 0 auto; width: 60px; height: 60px; }
+.bulle { flex: 1; min-width: 0; padding: 5px 14px 6px; border-radius: 16px; background: #0E1B3D; border: 2px solid rgba(255,61,203,0.6);
+  font-size: 17px; line-height: 1.3; color: #E8F2FF; max-height: 66px; overflow: hidden; }
+.bulle.alerte { border-color: #FFE45C; background: #1D2140; }
+.bulle b { color: #22E4FF; }
+.bulle .etape { display: block; font-size: 10px; letter-spacing: 3px; color: #FF3DCB; font-weight: 700; }
+.zone { flex: 1; position: relative; min-height: 0; overflow: hidden; }
+.zone canvas { position: absolute; left: 0; top: 0; }
+.biblio { flex: 0 0 auto; height: 110px; display: flex; align-items: center; justify-content: center; padding: 0 10px 0 10px;
+  background: rgba(10,20,46,0.96); border-top: 2px solid rgba(34,228,255,0.5); overflow: hidden; }
+.biblio.retour { background: rgba(255,61,203,0.22); }
+.biblio-vide { font-size: 14px; letter-spacing: 2px; color: #5D74A3; }
+.objet { flex: 0 0 auto; width: 104px; height: 90px; margin: 0 5px; border-radius: 14px; background: #0E1B3D; border: 2px solid #2C4A80; position: relative; text-align: center; padding-top: 7px; }
+.objet canvas { display: block; margin: 0 auto; pointer-events: none; }
+.objet span { display: block; font-size: 10px; font-weight: 700; letter-spacing: 1px; margin-top: 4px; color: #BFD4FF; white-space: nowrap; overflow: hidden; }
+.objet .nb { position: absolute; top: -7px; right: -7px; min-width: 24px; height: 24px; border-radius: 12px; background: #FF3DCB; color: #fff; font-size: 13px; font-weight: 800; line-height: 24px; padding: 0 5px; }
+.objet.vide { opacity: 0.3; }
+.page-biblio { flex: 0 0 auto; width: 56px; height: 90px; margin: 0 0 0 6px; border-radius: 14px; background: #1A1046; border: 2px solid #FF3DCB; color: #FF9BE6; font-size: 26px; }
+.objet.indice { border-color: #FFE45C; -webkit-animation: indice 1s ease-in-out infinite; animation: indice 1s ease-in-out infinite; }
+@-webkit-keyframes indice { 0%, 100% { box-shadow: 0 0 0 rgba(255,228,92,0); } 50% { box-shadow: 0 0 20px rgba(255,228,92,0.95); } }
+@keyframes indice { 0%, 100% { box-shadow: 0 0 0 rgba(255,228,92,0); } 50% { box-shadow: 0 0 20px rgba(255,228,92,0.95); } }
+
+/* ---------- fenêtres ---------- */
+.overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(3,6,16,0.78); display: flex; align-items: center; justify-content: center; z-index: 50; }
+.boite { background: #0E1B3D; border: 2px solid #22E4FF; box-shadow: 0 0 30px rgba(34,228,255,0.35); border-radius: 24px; padding: 18px 26px;
+  max-width: 92%; max-height: 92%; overflow-y: auto; -webkit-overflow-scrolling: touch; text-align: center; min-width: 320px; }
+.boite h2 { font-size: 28px; letter-spacing: 3px; color: #22E4FF; margin-bottom: 8px; }
+.boite p { font-size: 18px; margin: 8px auto; line-height: 1.4; max-width: 560px; }
+.boite p.gros { font-size: 20px; color: #FFE45C; }
+.boite p.petit { font-size: 12px; color: #9FB4DD; text-align: left; }
+.boutons-boite { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
+.ligne { display: flex; flex-wrap: wrap; justify-content: center; }
+.btn-boite { min-height: 56px; padding: 0 22px; margin: 5px; border-radius: 28px; font-size: 18px; font-weight: 800; letter-spacing: 1px; background: #1A2A4F; border: 2px solid #3A5A95; color: #DDEBFF; }
+.btn-boite.cyan { background: #22E4FF; border-color: #22E4FF; color: #070B18; }
+.btn-boite.rouge { background: #E53950; border-color: #E53950; color: #fff; }
+.btn-boite:active { -webkit-transform: scale(0.95); transform: scale(0.95); }
+.etoile-gagne { font-size: 70px; line-height: 1.1; -webkit-animation: apparait 0.6s ease-out; animation: apparait 0.6s ease-out; }
+@-webkit-keyframes apparait { 0% { -webkit-transform: scale(0) rotate(-90deg); } 100% { -webkit-transform: scale(1) rotate(0); } }
+@keyframes apparait { 0% { transform: scale(0) rotate(-90deg); } 100% { transform: scale(1) rotate(0); } }
+.choix-voix { width: 100%; font-size: 16px; padding: 8px; border-radius: 10px; border: 2px solid #2C4A80; background: #0B1530; color: #DDEBFF; margin: 6px 0; }
+.confetti { position: fixed; top: -24px; width: 10px; height: 16px; border-radius: 3px; z-index: 60; pointer-events: none;
+  -webkit-animation: tomber 2.8s linear forwards; animation: tomber 2.8s linear forwards; }
+@-webkit-keyframes tomber { 0% { -webkit-transform: translateY(0) rotate(0); } 100% { -webkit-transform: translateY(110vh) rotate(720deg); } }
+@keyframes tomber { 0% { transform: translateY(0) rotate(0); } 100% { transform: translateY(110vh) rotate(720deg); } }
+
+/* ---------- petits écrans ---------- */
+@media (max-height: 640px) {
+  .barre { height: 60px; } .rond { width: 46px; height: 46px; font-size: 20px; } #robot-jeu { width: 48px; height: 48px; }
+  .bulle { font-size: 14px; max-height: 54px; } .biblio { height: 92px; } .objet { height: 78px; width: 92px; }
+}
+@media (max-width: 800px) {
+  .t2 { font-size: 38px; } #robot-accueil { width: 96px; height: 96px; } .score { margin-left: 12px; font-size: 18px; }
+  .chapitre { width: 46%; } .objet { width: 86px; margin: 0 3px; }
+}

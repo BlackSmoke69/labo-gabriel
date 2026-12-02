@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Labo Gabriel">
+<meta name="theme-color" content="#070B18">
+<title>Le Labo de Gabriel</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section id="ecran-accueil" class="ecran actif defile">
+  <div class="accueil">
+    <div class="entete">
+      <canvas id="robot-accueil" width="130" height="130"></canvas>
+      <div class="titres">
+        <div class="t1">LE LABO DE</div>
+        <div class="t2">GABRIEL</div>
+        <div class="t3">LE PROFESSIONNEL</div>
+      </div>
+      <div class="score">⭐ <span id="nb-etoiles">0</span></div>
+    </div>
+    <div class="section-titre">MISSIONS</div>
+    <div id="chapitres" class="chapitres"></div>
+    <button id="btn-libre" class="btn-libre">🛠️ ATELIER LIBRE</button>
+    <div class="section-titre">MES BADGES</div>
+    <div id="badges" class="badges"></div>
+    <button id="btn-parents" class="btn-parents">Espace parents (appui long)</button>
+  </div>
+</section>
+
+<section id="ecran-jeu" class="ecran">
+  <div class="barre">
+    <button class="rond" id="btn-menu">⌂</button>
+    <canvas id="robot-jeu" width="60" height="60"></canvas>
+    <div class="bulle" id="bulle"></div>
+    <button class="rond" id="btn-redire">🔊</button>
+    <button class="rond" id="btn-aide">💡</button>
+    <button class="rond cache" id="btn-effacer">🗑️</button>
+  </div>
+  <div class="zone" id="zone"><canvas id="plateau"></canvas></div>
+  <div class="biblio" id="biblio"></div>
+</section>
+
+<div id="overlay" class="overlay cache"><div id="boite" class="boite"></div></div>
+
+<script src="voix/liste.js"></script>
+<script src="js/sons.js"></script>
+<script src="js/circuit.js"></script>
+<script src="js/composants.js"></script>
+<script src="js/niveaux.js"></script>
+<script src="js/jeu.js"></script>
+</body>
+</html>
